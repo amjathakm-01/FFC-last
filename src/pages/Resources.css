@@ -1,0 +1,67 @@
+.resources-page .page-hero {
+  padding: 10rem 0 4rem;
+  text-align: center;
+  background: var(--gradient-hero);
+}
+
+.resources-content { padding: var(--section-padding); }
+
+.resources-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+
+.resource-card {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.resource-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.resource-icon { font-size: 2rem; }
+
+.resource-type {
+  padding: 0.2rem 0.7rem;
+  background: rgba(8, 145, 178, 0.08);
+  border: 1px solid rgba(8, 145, 178, 0.15);
+  border-radius: 50px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+}
+
+.resource-card h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
+.resource-card p { color: var(--text-secondary); font-size: 0.85rem; flex-grow: 1; margin-bottom: 1rem; }
+.resource-link { color: var(--accent-cyan); font-size: 0.85rem; font-weight: 600; }
+.resource-card:hover .resource-link { color: var(--accent-blue); }
+
+.tools-section { padding: var(--section-padding); background: #f0f9ff; }
+
+.tools-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
+
+.tool-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
+  text-align: center;
+  transition: var(--transition-smooth);
+  box-shadow: var(--shadow-card);
+}
+
+.tool-card:hover { transform: translateY(-4px); border-color: rgba(8,145,178,0.3); }
+.tool-icon { font-size: 2rem; }
+.tool-card strong { font-size: 0.95rem; }
+.tool-card span:last-child { color: var(--text-muted); font-size: 0.8rem; }
+
+@media (max-width: 900px) {
+  .resources-grid { grid-template-columns: repeat(2, 1fr); }
+  .tools-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .resources-grid { grid-template-columns: 1fr; }
+  .tools-grid { grid-template-columns: repeat(2, 1fr); }
+}

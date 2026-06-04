@@ -1,0 +1,85 @@
+.about-page .page-hero {
+  padding: 10rem 0 4rem;
+  text-align: center;
+  background: var(--gradient-hero);
+}
+
+.about-mission { padding: var(--section-padding); }
+
+.mission-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.mission-card { text-align: center; }
+.mission-icon { font-size: 2.5rem; display: block; margin-bottom: 1rem; }
+.mission-card h3 { font-size: 1.3rem; margin-bottom: 0.8rem; }
+.mission-card p { color: var(--text-secondary); font-size: 0.95rem; }
+
+.about-story { padding: var(--section-padding); background: #f0f9ff; }
+
+.story-content {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.story-text p { color: var(--text-secondary); margin: 1rem 0; line-height: 1.8; }
+
+.story-highlights { display: flex; gap: 1.5rem; margin-top: 2rem; }
+
+.highlight {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-card);
+}
+
+.story-visual { display: flex; flex-direction: column; gap: 1rem; }
+
+.visual-card {
+  padding: 2rem;
+  border-radius: var(--card-radius);
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  text-align: center;
+  border: 1px solid var(--border-color);
+  transition: var(--transition-smooth);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-card);
+}
+
+.visual-card:hover { transform: translateX(10px); border-color: rgba(8,145,178,0.3); }
+.v1 { border-left: 4px solid var(--accent-cyan); }
+.v2 { border-left: 4px solid var(--accent-purple); }
+.v3 { border-left: 4px solid var(--accent-magenta); }
+
+.about-team { padding: var(--section-padding); }
+
+.team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.team-card { text-align: center; }
+.team-avatar { font-size: 3rem; display: block; margin-bottom: 1rem; }
+.team-card h3 { font-size: 1.1rem; margin-bottom: 0.3rem; }
+.team-role { color: var(--accent-cyan); font-size: 0.85rem; font-weight: 600; margin-bottom: 0.5rem; }
+.team-expertise {
+  display: inline-block;
+  padding: 0.25rem 0.8rem;
+  background: rgba(37,99,235,0.06);
+  border-radius: 50px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .mission-grid, .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .story-content { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+@media (max-width: 600px) {
+  .mission-grid, .team-grid { grid-template-columns: 1fr; }
+  .story-highlights { flex-direction: column; }
+}
